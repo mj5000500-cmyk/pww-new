@@ -1,0 +1,7 @@
+﻿LOG 2026/12/10
+Save Path: C:\Users\Dell\Desktop\Mtprss-main\Mtprss-main\Logs
+Task Start: 2026/12/10 08:50:20
+Task CommandLine: C:\Users\Dell\Desktop\Mtprss-main\Mtprss-main\N_m3u8DL-RE.exe https://example.com/a.mpd --key 00000000000000000000000000000000:00000000000000000000000000000000 --decryption-binary-path C:\Users\Dell\Desktop\Mtprss-main\Mtprss-main\bin\mp4decrypt.exe
+
+08:50:20.169 INFO : N_m3u8DL-RE (Beta version) 20251029
+08:50:20.171 EXTRA: ffmpeg => C:\Users\Dell\AppData\Local\Microsoft\WinGet\Packages\yt-dlp.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-N-120858-gae448e00af-win64-gpl/bin\ffmpeg.exe

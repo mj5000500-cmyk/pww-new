@@ -1,0 +1,21 @@
+﻿LOG 2026/12/10
+Save Path: C:\Users\Dell\Desktop\Mtprss-main\Mtprss-main\Logs
+Task Start: 2026/12/10 08:50:20
+Task CommandLine: C:\Users\Dell\Desktop\Mtprss-main\Mtprss-main\N_m3u8DL-RE.exe https://example.com/a.mpd --key 00000000000000000000000000000000:00000000000000000000000000000000 --decryption-binary-path C:\Users\Dell\Desktop\Mtprss-main\Mtprss-main\bin\mp4decrypt.exe
+
+08:50:20.347 INFO : N_m3u8DL-RE (Beta version) 20251029
+08:50:20.349 EXTRA: ffmpeg => C:\Users\Dell\AppData\Local\Microsoft\WinGet\Packages\yt-dlp.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-N-120858-gae448e00af-win64-gpl/bin\ffmpeg.exe
+08:50:20.350 EXTRA: mp4decrypt => C:\Users\Dell\Desktop\Mtprss-main\Mtprss-main\bin\mp4decrypt.exe
+08:50:20.351 INFO : Loading URL: https://example.com/a.mpd
+08:50:20.634 INFO : New version detected! v0.6.0-beta
+08:50:20.890 WARN : Response status code does not indicate success: 404 (Not Found). (1/10)
+08:50:22.402 INFO : Loading URL: https://example.com/a.mpd
+08:50:22.666 WARN : Response status code does not indicate success: 404 (Not Found). (2/10)
+08:50:24.169 INFO : Loading URL: https://example.com/a.mpd
+08:50:24.450 WARN : Response status code does not indicate success: 404 (Not Found). (3/10)
+08:50:25.961 INFO : Loading URL: https://example.com/a.mpd
+08:50:26.248 WARN : Response status code does not indicate success: 404 (Not Found). (4/10)
+08:50:27.749 INFO : Loading URL: https://example.com/a.mpd
+08:50:28.036 WARN : Response status code does not indicate success: 404 (Not Found). (5/10)
+08:50:29.538 INFO : Loading URL: https://example.com/a.mpd
+08:50:29.835 WARN : Response status code does not indicate success: 404 (Not Found). (6/10)
